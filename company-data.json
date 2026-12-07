@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T02:03:11",
- "count": 4036,
+ "generated_at": "2026-12-07T02:25:47",
+ "count": 4038,
  "failed_regions": [],
  "companies": [
   {
@@ -2912,7 +2912,7 @@
    "tel": "051-262-2088",
    "homepage": "",
    "mgmt_no": "3340000-106-2009-00010",
-   "updated_at": "2025-12-15 16:15:28",
+   "updated_at": "2026-12-05 22:14:33",
    "is_existing_customer": null
   },
   {
@@ -3185,7 +3185,7 @@
    "tel": "051-244-4800",
    "homepage": "",
    "mgmt_no": "3340000-106-2009-00021",
-   "updated_at": "2026-08-25 22:15:00",
+   "updated_at": "2026-12-05 22:14:33",
    "is_existing_customer": null
   },
   {
@@ -4004,7 +4004,7 @@
    "tel": "",
    "homepage": "",
    "mgmt_no": "3340000-106-2023-00005",
-   "updated_at": "2026-02-10 22:15:00",
+   "updated_at": "2026-12-05 22:14:34",
    "is_existing_customer": null
   },
   {
@@ -5240,6 +5240,19 @@
    "homepage": "",
    "mgmt_no": "5350000-106-1998-00002",
    "updated_at": "2026-05-06 22:00:16",
+   "is_existing_customer": null
+  },
+  {
+   "name": "(주)오비에스",
+   "address": "경상남도 창녕군 도천면 논리우강길 407",
+   "status": "영업/정상",
+   "detail_status": "영업",
+   "permit_date": "2026-12-04",
+   "closed_date": "",
+   "tel": "",
+   "homepage": "",
+   "mgmt_no": "5410000-106-2026-00004",
+   "updated_at": "2026-12-05 21:44:28",
    "is_existing_customer": null
   },
   {
@@ -6773,7 +6786,7 @@
    "tel": "051-203-3907",
    "homepage": "",
    "mgmt_no": "3340000-106-2017-00006",
-   "updated_at": "2025-12-15 16:15:28",
+   "updated_at": "2026-12-05 22:14:33",
    "is_existing_customer": null
   },
   {
@@ -7501,7 +7514,7 @@
    "tel": "",
    "homepage": "",
    "mgmt_no": "3340000-106-2018-00011",
-   "updated_at": "2026-10-23 22:14:59",
+   "updated_at": "2026-12-05 22:14:34",
    "is_existing_customer": null
   },
   {
@@ -12480,7 +12493,7 @@
    "tel": "051-263-5870",
    "homepage": "",
    "mgmt_no": "3340000-106-1985-00140",
-   "updated_at": "2025-12-15 16:15:28",
+   "updated_at": "2026-12-05 22:14:33",
    "is_existing_customer": null
   },
   {
@@ -19734,7 +19747,7 @@
    "tel": "051-816-8831",
    "homepage": "",
    "mgmt_no": "3290000-106-2017-00008",
-   "updated_at": "2026-05-11 22:37:43",
+   "updated_at": "2026-12-05 22:14:33",
    "is_existing_customer": null
   },
   {
@@ -32799,7 +32812,7 @@
    "tel": "051-265-2036",
    "homepage": "",
    "mgmt_no": "3340000-106-1994-00042",
-   "updated_at": "2025-12-15 16:15:28",
+   "updated_at": "2026-12-05 22:14:33",
    "is_existing_customer": null
   },
   {
@@ -34749,7 +34762,7 @@
    "tel": "070-8778-2369",
    "homepage": "",
    "mgmt_no": "3290000-106-2026-00008",
-   "updated_at": "2026-10-09 22:15:00",
+   "updated_at": "2026-12-05 22:14:33",
    "is_existing_customer": null
   },
   {
@@ -34844,16 +34857,16 @@
    "is_existing_customer": null
   },
   {
-   "name": "웰씨커피",
-   "address": "울산광역시 남구 도산로119번길 22-24, 1층 102호 (달동)",
+   "name": "웰씨커피 로스터리",
+   "address": "울산광역시 중구 산전길 8, 1층 (남외동)",
    "status": "영업/정상",
    "detail_status": "영업",
    "permit_date": "2022-12-29",
    "closed_date": "",
    "tel": "",
    "homepage": "",
-   "mgmt_no": "3700000-106-2022-00012",
-   "updated_at": "2026-05-06 22:45:31",
+   "mgmt_no": "3690000-106-2022-00006",
+   "updated_at": "2026-12-05 22:44:33",
    "is_existing_customer": null
   },
   {
@@ -35048,7 +35061,7 @@
    "tel": "051-202-9977",
    "homepage": "",
    "mgmt_no": "3340000-106-1997-00027",
-   "updated_at": "2025-12-15 16:15:28",
+   "updated_at": "2026-12-05 22:14:33",
    "is_existing_customer": null
   },
   {
@@ -37167,7 +37180,7 @@
    "tel": "051-264-8898",
    "homepage": "",
    "mgmt_no": "3340000-106-2007-00007",
-   "updated_at": "2025-12-15 16:15:28",
+   "updated_at": "2026-12-05 22:14:33",
    "is_existing_customer": null
   },
   {
@@ -47295,6 +47308,19 @@
    "homepage": "",
    "mgmt_no": "5390000-106-2013-00003",
    "updated_at": "2025-12-15 16:15:28",
+   "is_existing_customer": null
+  },
+  {
+   "name": "트리플푸드",
+   "address": "경상남도 김해시 칠산로325번길 5, 1층 (화목동)",
+   "status": "영업/정상",
+   "detail_status": "영업",
+   "permit_date": "2026-12-04",
+   "closed_date": "",
+   "tel": "",
+   "homepage": "",
+   "mgmt_no": "5350000-106-2026-00020",
+   "updated_at": "2026-12-05 21:44:32",
    "is_existing_customer": null
   },
   {
