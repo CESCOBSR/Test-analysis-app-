@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T09:18:06",
- "count": 4037,
+ "generated_at": "2026-12-12T10:59:27",
+ "count": 4035,
  "failed_regions": [],
  "companies": [
   {
@@ -1742,7 +1742,7 @@
    "tel": "",
    "homepage": "",
    "mgmt_no": "5450000-106-2026-00005",
-   "updated_at": "2026-07-03 21:45:00",
+   "updated_at": "2026-12-10 21:44:28",
    "is_existing_customer": null
   },
   {
@@ -5174,7 +5174,7 @@
    "tel": "055-381-0890",
    "homepage": "",
    "mgmt_no": "3730000-106-1992-00003",
-   "updated_at": "2026-05-06 22:45:17",
+   "updated_at": "2026-12-11 22:44:28",
    "is_existing_customer": null
   },
   {
@@ -6267,19 +6267,6 @@
    "homepage": "",
    "mgmt_no": "3310000-106-2024-00003",
    "updated_at": "2026-04-17 03:03:03",
-   "is_existing_customer": null
-  },
-  {
-   "name": "(주)정심",
-   "address": "경상남도 양산시 하북면 백록로 185, 1동 1층",
-   "status": "영업/정상",
-   "detail_status": "영업",
-   "permit_date": "2022-01-06",
-   "closed_date": "",
-   "tel": "1670-3387",
-   "homepage": "",
-   "mgmt_no": "5380000-106-2022-00001",
-   "updated_at": "2025-12-15 16:15:28",
    "is_existing_customer": null
   },
   {
@@ -16835,7 +16822,7 @@
    "tel": "",
    "homepage": "",
    "mgmt_no": "5310000-106-2016-00003",
-   "updated_at": "2025-12-15 16:15:28",
+   "updated_at": "2026-12-11 21:44:31",
    "is_existing_customer": null
   },
   {
@@ -21372,7 +21359,7 @@
    "tel": "",
    "homepage": "",
    "mgmt_no": "3350000-106-2025-00005",
-   "updated_at": "2026-05-04 22:35:52",
+   "updated_at": "2026-12-11 22:14:28",
    "is_existing_customer": null
   },
   {
@@ -22374,19 +22361,6 @@
    "homepage": "",
    "mgmt_no": "3310000-106-2024-00004",
    "updated_at": "2025-12-15 16:15:28",
-   "is_existing_customer": null
-  },
-  {
-   "name": "밀리언푸드",
-   "address": "경상남도 김해시 김해대로2529번길 20, 1층 (어방동)",
-   "status": "영업/정상",
-   "detail_status": "영업",
-   "permit_date": "2025-03-05",
-   "closed_date": "",
-   "tel": "",
-   "homepage": "",
-   "mgmt_no": "5350000-106-2025-00005",
-   "updated_at": "2026-05-06 22:00:29",
    "is_existing_customer": null
   },
   {
@@ -28800,7 +28774,7 @@
   },
   {
    "name": "슬렁커피",
-   "address": "부산광역시 사상구 진사로 16, 1층 (주례동)",
+   "address": "부산광역시 사상구 양지로22번길 9, 1층 일부 (주례동)",
    "status": "영업/정상",
    "detail_status": "영업",
    "permit_date": "2020-01-30",
@@ -28808,7 +28782,7 @@
    "tel": "",
    "homepage": "",
    "mgmt_no": "3390000-106-2020-00001",
-   "updated_at": "2026-05-08 22:31:52",
+   "updated_at": "2026-12-10 22:14:29",
    "is_existing_customer": null
   },
   {
@@ -31863,7 +31837,7 @@
    "tel": "051-343-1004",
    "homepage": "",
    "mgmt_no": "3320000-106-1996-00303",
-   "updated_at": "2026-09-16 22:15:00",
+   "updated_at": "2026-12-11 22:14:28",
    "is_existing_customer": null
   },
   {
